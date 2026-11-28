@@ -22,27 +22,13 @@ kz零售分析_八任务/
 
 ## 运行顺序
 
-按任务编号依次执行即可，后一个任务依赖前一个的输出：
-
-```bash
-cd 任务2_环境准备 && python task2_env_check.py
-cd ../任务3_数据读取与预处理 && python task3_clean.py     # 生成 clean_orders.csv（约 30 秒）
-cd ../任务4_月度消费趋势 && python task4_monthly.py
-cd ../任务5_品牌消费分析 && python task5_brand.py
-cd ../任务6_用户个体消费分析 && python task6_user.py
-cd ../任务7_用户消费行为分析 && python task7_behavior.py
-cd ../任务8_项目报告 && python task8_report.py            # 生成 Word 报告
-```
-
-依赖：`pandas`、`numpy`、`matplotlib`、`openpyxl`、`python-docx`。
 
 ## 数据处理要点
 
-原始文件有 16.4% 的行存在**字段塌陷**：三个连续空字段导致逗号被合并，整行从 price 开始左移一格。
+原始文件有16.4%的行存在**字段塌陷**：三个连续空字段导致逗号被合并，整行从 price 开始左移一格。
 pandas 按列名读取不会报错，表现却是「43 万行价格缺失」。本项目在读取前先逐行统计逗号数并补齐字段，
 属于结构修复而非删除，因此清洗保留率高达 **99.03%**。
 
-另有三个易错点，详见 `任务3/数据字典.md`：长整型 ID 必须用整数类型读、导出 CSV 需指定 `\n` 换行符、时间需从 UTC 转北京时间。
 
 ## 主要结论
 
