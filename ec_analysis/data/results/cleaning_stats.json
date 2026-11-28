@@ -1,0 +1,51 @@
+{
+  "raw_rows": 2633521,
+  "struct_fixed_rows": 431954,
+  "dropped_bad_time": 19631,
+  "dropped_price_null_or_le0": 3813,
+  "dropped_price_outlier_iqr": 1447,
+  "dropped_price_outlier_abs": 6,
+  "dropped_duplicates": 675,
+  "final_rows": 2607955,
+  "final_orders": 1423376,
+  "final_products": 24796,
+  "final_brands": 909,
+  "final_users": 234167,
+  "final_gmv": 342344318.45000005,
+  "final_avg_order_value": 240.51573052376887,
+  "final_avg_item_price": 131.26925826941033,
+  "rows_4_11": 1706479,
+  "gmv_4_11": 243288122.68,
+  "time_min": "2020-01-05 11:26:46",
+  "time_max": "2020-11-21 18:10:30",
+  "keep_rate": 0.9902920842476669,
+  "missing_user_ratio": 0.7702134431000535,
+  "missing_cc_ratio": 0.3953097350222684,
+  "missing_brand_ratio": 0.2055392060062386,
+  "funnel": [
+    [
+      "原始记录",
+      2633521
+    ],
+    [
+      "剔除异常时间",
+      2613890
+    ],
+    [
+      "剔除空价/非正价格",
+      2610077
+    ],
+    [
+      "剔除价格异常",
+      2608630
+    ],
+    [
+      "去重",
+      2607955
+    ],
+    [
+      "最终有效记录",
+      2607955
+    ]
+  ]
+}

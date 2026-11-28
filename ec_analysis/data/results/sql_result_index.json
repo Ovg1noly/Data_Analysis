@@ -1,0 +1,261 @@
+{
+  "q01_monthly_trend": {
+    "rows": 11,
+    "cols": [
+      "month",
+      "月份",
+      "销量件数",
+      "订单数",
+      "GMV",
+      "客单价",
+      "件单价",
+      "日均GMV",
+      "记录数",
+      "动销SKU数",
+      "GMV环比百分比",
+      "订单环比百分比"
+    ],
+    "file": "q01_monthly_trend.csv",
+    "seconds": 2.83
+  },
+  "q02_daily_trend": {
+    "rows": 322,
+    "cols": [
+      "日期",
+      "星期",
+      "销量件数",
+      "订单数",
+      "GMV",
+      "客单价"
+    ],
+    "file": "q02_daily_trend.csv",
+    "seconds": 1.84
+  },
+  "q03_category_l1": {
+    "rows": 14,
+    "cols": [
+      "一级品类",
+      "销量件数",
+      "订单数",
+      "动销SKU数",
+      "GMV",
+      "GMV占比百分比",
+      "件单价",
+      "单均金额"
+    ],
+    "file": "q03_category_l1.csv",
+    "seconds": 5.32
+  },
+  "q04_category_l2": {
+    "rows": 20,
+    "cols": [
+      "二级品类",
+      "销量件数",
+      "GMV",
+      "件单价",
+      "GMV占比百分比"
+    ],
+    "file": "q04_category_l2.csv",
+    "seconds": 2.75
+  },
+  "q05_brand_top": {
+    "rows": 20,
+    "cols": [
+      "品牌",
+      "销量件数",
+      "动销SKU数",
+      "GMV",
+      "件单价",
+      "GMV占比百分比"
+    ],
+    "file": "q05_brand_top.csv",
+    "seconds": 2.98
+  },
+  "q06_brand_concentration": {
+    "rows": 1,
+    "cols": [
+      "有效品牌数",
+      "CR5",
+      "CR10",
+      "CR20",
+      "长尾品牌占比"
+    ],
+    "file": "q06_brand_concentration.csv",
+    "seconds": 3.22
+  },
+  "q07_price_band": {
+    "rows": 7,
+    "cols": [
+      "价格带",
+      "销量件数",
+      "订单数",
+      "GMV",
+      "GMV占比百分比",
+      "件数占比百分比",
+      "件单价"
+    ],
+    "file": "q07_price_band.csv",
+    "seconds": 2.59
+  },
+  "q08_hourly": {
+    "rows": 24,
+    "cols": [
+      "小时",
+      "销量件数",
+      "订单数",
+      "GMV",
+      "日均订单数"
+    ],
+    "file": "q08_hourly.csv",
+    "seconds": 1.67
+  },
+  "q09_weekday_hour": {
+    "rows": 168,
+    "cols": [
+      "星期序号",
+      "星期",
+      "小时",
+      "订单数"
+    ],
+    "file": "q09_weekday_hour.csv",
+    "seconds": 3.8
+  },
+  "q10_weekday": {
+    "rows": 7,
+    "cols": [
+      "星期序号",
+      "星期",
+      "天数",
+      "日均GMV",
+      "日均订单数",
+      "客单价"
+    ],
+    "file": "q10_weekday.csv",
+    "seconds": 4.18
+  },
+  "q11_category_month_matrix": {
+    "rows": 154,
+    "cols": [
+      "一级品类",
+      "月份",
+      "GMV"
+    ],
+    "file": "q11_category_month_matrix.csv",
+    "seconds": 5.09
+  },
+  "q12_brand_category_matrix": {
+    "rows": 48,
+    "cols": [
+      "品牌",
+      "一级品类",
+      "GMV"
+    ],
+    "file": "q12_brand_category_matrix.csv",
+    "seconds": 4.25
+  },
+  "q13_order_size": {
+    "rows": 10,
+    "cols": [
+      "订单件数",
+      "订单数",
+      "订单占比百分比"
+    ],
+    "file": "q13_order_size.csv",
+    "seconds": 0.52
+  },
+  "q14_order_value_dist": {
+    "rows": 7,
+    "cols": [
+      "订单金额档",
+      "订单数",
+      "订单占比百分比",
+      "GMV",
+      "档内均值"
+    ],
+    "file": "q14_order_value_dist.csv",
+    "seconds": 3.28
+  },
+  "q15_user_repeat": {
+    "rows": 15,
+    "cols": [
+      "购买订单数",
+      "用户数",
+      "用户占比百分比"
+    ],
+    "file": "q15_user_repeat.csv",
+    "seconds": 2.46
+  },
+  "q16_user_summary": {
+    "rows": 1,
+    "cols": [
+      "有ID用户数",
+      "人均订单数",
+      "人均消费额",
+      "复购率百分比",
+      "高频用户占比百分比"
+    ],
+    "file": "q16_user_summary.csv",
+    "seconds": 2.59
+  },
+  "q17_top_products": {
+    "rows": 20,
+    "cols": [
+      "商品ID",
+      "品牌",
+      "品类编码",
+      "销量件数",
+      "GMV",
+      "件均价"
+    ],
+    "file": "q17_top_products.csv",
+    "seconds": 7.49
+  },
+  "q18_month_category_share": {
+    "rows": 154,
+    "cols": [
+      "一级品类",
+      "月份",
+      "GMV",
+      "当月份额百分比"
+    ],
+    "file": "q18_month_category_share.csv",
+    "seconds": 5.11
+  },
+  "q19_promo_days": {
+    "rows": 6,
+    "cols": [
+      "时段类型",
+      "天数",
+      "GMV",
+      "日均GMV",
+      "日均订单数",
+      "客单价"
+    ],
+    "file": "q19_promo_days.csv",
+    "seconds": 7.53
+  },
+  "q20_unknown_quality": {
+    "rows": 2,
+    "cols": [
+      "分组",
+      "记录数",
+      "记录占比百分比",
+      "GMV",
+      "GMV占比百分比",
+      "件单价"
+    ],
+    "file": "q20_unknown_quality.csv",
+    "seconds": 4.69
+  },
+  "q21_category_price_matrix": {
+    "rows": 76,
+    "cols": [
+      "一级品类",
+      "价格带",
+      "GMV",
+      "品类内占比百分比"
+    ],
+    "file": "q21_category_price_matrix.csv",
+    "seconds": 4.87
+  }
+}
