@@ -3,13 +3,12 @@
 基于 Kaggle 公开数据集 `kz.csv`（原始 263.4 万行）的一次完整电商数据分析实践，按 8 个任务组织，
 每个任务有独立脚本、结果表与图表，最后汇总为一份 Word 分析报告。
 
-数据：`D:/项目/kz.csv`（285 MB，2,633,521 行 × 8 列）
+数据：(https://www.kaggle.com/datasets/mkechinov/ecommerce-purchase-history-from-electronics-store)
 
 ## 目录结构
 
 ```
 kz零售分析_八任务/
-├── _style.py                     全项目共用的绘图样式（配色、中文字体、保存）
 ├── 任务1_需求与目标/              项目需求说明.md
 ├── 任务2_环境准备/                task2_env_check.py、环境检查报告.txt
 ├── 任务3_数据读取与预处理/        task3_clean.py、clean_orders.csv、数据字典.md、清洗日志.txt、fig/
